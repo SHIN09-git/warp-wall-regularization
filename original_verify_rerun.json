@@ -1,0 +1,62 @@
+{
+  "problem": "PHYS-0005",
+  "quantity": "negative Eulerian volume integral divided by v^2 R",
+  "darboux_cells": 65536,
+  "aspect_ratios": [
+    {
+      "S_over_R": "11/10",
+      "radial_exact": "11/12",
+      "sharp_quadrature": "0.9104820483460604971561",
+      "rigorous_enclosure": [
+        "0.91047186293831962590080217682554",
+        "0.91049187495211215418686412129001"
+      ],
+      "improvement_percent": "0.6746856349752185"
+    },
+    {
+      "S_over_R": "2",
+      "radial_exact": "1/6",
+      "sharp_quadrature": "0.1439000115290442717556",
+      "rigorous_enclosure": [
+        "0.14389849222731856232669370561723",
+        "0.14390124394973236726483335400339"
+      ],
+      "improvement_percent": "13.65999308257344"
+    },
+    {
+      "S_over_R": "10",
+      "radial_exact": "5/54",
+      "sharp_quadrature": "0.04887689243521734207821",
+      "rigorous_enclosure": [
+        "0.048876364724380154142923735209960",
+        "0.048877193075366450323320103556893"
+      ],
+      "improvement_percent": "47.21295616996527"
+    }
+  ],
+  "cartesian_check_S_over_R_2": [
+    {
+      "cells_per_core_radius": 8,
+      "energy": 0.12981428186012037,
+      "max_linear_residual": 1.887379141862766e-15,
+      "relative_error": 0.09788553537454647
+    },
+    {
+      "cells_per_core_radius": 16,
+      "energy": 0.1370160576317053,
+      "max_linear_residual": 2.6645352591003757e-15,
+      "relative_error": 0.047838452715825874
+    },
+    {
+      "cells_per_core_radius": 32,
+      "energy": 0.1404924890210389,
+      "max_linear_residual": 7.105427357601002e-15,
+      "relative_error": 0.02367979315496871
+    }
+  ],
+  "versions": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
