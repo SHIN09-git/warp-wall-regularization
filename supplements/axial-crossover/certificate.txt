@@ -1,0 +1,4 @@
+Q<0 on [1/20,3/10]: 51 convex interpolation nodes
+Q'>0 on [3/10,11]: 174 one-sided secant cells
+critical k: 1.308135 < k* < 1.308136
+linear onset slope: 0.80 < c* < 0.82
