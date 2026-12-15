@@ -1,0 +1,8 @@
+k=2, axial, M=589/500, N=32768: P > T_rad
+k=2, axial, M=1179/1000, N=32768: P < T_rad
+k=2, full, M=1339/1000, N=32768: P > T_rad
+k=2, full, M=67/50, N=32768: P < T_rad
+k=11/10, axial, M=10, N=4096: P < T_rad
+k=2, N=16384: C0 < 0.14391
+k=2, full, M=100, N=8192+16384: 0.0000938 < P-C0 < 0.0000941
+k=2, both caps, M=100: retained fraction > 99.58%
