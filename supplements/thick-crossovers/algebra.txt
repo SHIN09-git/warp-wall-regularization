@@ -1,0 +1,8 @@
+central layer OK
+averaged reciprocal OK
+full coefficient OK
+axial slice identity OK
+inner end OK
+inner simplification OK
+integrated axial constant OK
+closed form OK

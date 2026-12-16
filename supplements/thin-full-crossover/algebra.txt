@@ -1,0 +1,9 @@
+coefficient 1 OK
+coefficient 2 OK
+coefficient 3 OK
+coefficient 4 OK
+elliptic reduction OK
+regular quadratic term OK
+outer finite part OK
+removable pole OK
+inner finite part OK
