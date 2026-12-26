@@ -56,6 +56,6 @@ python warp_wall_regularization.py --etas 0.01 --grids 32 64 --neighbors --outpu
 
 ## 授权 / License
 
-本版采用 [SHIN09 Research License 1.0](LICENSE)。符合条件的独立用户可以借助 Claude 开展研究，也可以自行评测 Claude 并发表结果。Anthropic 及代其行事者不得使用许可覆盖的材料训练或评测 AI 模型或系统。[基础条款](MITNC-1.1.txt)和[适用范围](LICENSING.md)列出具体条件和例外。
+本项目有权许可的原创研究材料采用 [MITNC-1.1](LICENSE)。[授权说明](LICENSING.md)列出了适用版本和例外。
 
-This release uses the [SHIN09 Research License 1.0](LICENSE). Eligible independent users can use Claude for research and publish their own evaluations of Claude. Anthropic and those acting for it may not use covered material to train or evaluate AI models or systems. See the [Base Terms](MITNC-1.1.txt) and [scope and exceptions](LICENSING.md).
+See [license scope, exceptions and covered snapshots](LICENSING.md).
