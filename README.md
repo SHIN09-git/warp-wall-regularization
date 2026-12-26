@@ -53,3 +53,9 @@ python warp_wall_regularization.py --etas 0.01 --grids 32 64 --neighbors --outpu
 | `summary` | 多档变分估计的交集、最优壁形的纵向与横向能量区间、相对原径向值的降幅及原降幅保留率。 |
 
 [原 PR 和提交讨论](https://github.com/Okidoki9903/unsolved-science/pull/3406) · [原程序的固定版本](https://github.com/SHIN09-git/unsolved-science/blob/65d62312ebd7db6736fba2ce3993691ab22967d6/submissions/solutions/PHYS-0005/artifacts/shin09-git-transverse-capacity/verify.py)
+
+## 授权 / License
+
+本项目有权许可的原创研究材料采用 [MITNC-1.1](LICENSE)。[授权说明](LICENSING.md)列出了适用版本和例外。
+
+See [license scope, exceptions and covered snapshots](LICENSING.md).
